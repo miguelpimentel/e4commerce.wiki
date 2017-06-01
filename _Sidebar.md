@@ -27,22 +27,22 @@
 
 * [Papéis](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Papeis)
 
-* [Gerenciamento]
+* [Gerenciamento]()
 
 ----
 **Artefatos**
 
-* [Modelo de Domínio]
+* [Modelo de Domínio]()
 
-* [Roadmap]
+* [Roadmap]()
 
-* [Diagrama de Classe]
+* [Diagrama de Classe]()
 
 * [Diagrama de Pacotes](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Diagrama-de-Pacotes)
 
-* [Padrões GRASP do Projeto]
+* [Padrões GRASP do Projeto]()
 
-* [Padrões GoF Relacionados ao Projeto]
+* [Padrões GoF Relacionados ao Projeto]()
 
 * [Folha de Estilo](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Folha-de-Estilo)
 
