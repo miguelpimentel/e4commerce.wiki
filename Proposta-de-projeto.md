@@ -22,4 +22,4 @@ Algumas das vantagens que o framework irá oferecer:
 
 * Responsabilidade para criação dos componentes do MVC relacionados as entidades criadas, na questão que envolve a tecnologia Ruby on Rails
 
-<p align="justify">O grupo irá se basear na gem Spree, que também é responsável por gerenciamento de e-commerce, ela pode ser encontrada [aqui](https://github.com/spree/spree) !
+O grupo irá se basear na gem Spree, que também é responsável por gerenciamento de e-commerce, ela pode ser encontrada [aqui](https://github.com/spree/spree) !
