@@ -5,7 +5,7 @@
 
 * [Rake](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Rake)
 
-* [Componentes]()
+* [Componentes](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Componentes)
 
 * [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O-Ruby-On-Rails)
 
