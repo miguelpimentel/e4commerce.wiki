@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|02/06/2017|1.0|Criação da estrutura do documento | Gustavo Lopes |
+|02/06/2017|0.1|Criação da estrutura do documento | Gustavo Lopes |
+|02/06/2017|1.0|Introdução | Daniel Moura |
 
 # Proposta de projeto
 
