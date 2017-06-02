@@ -25,9 +25,8 @@
 ----
 **Configuração de Ambiente**
 
-* [Configuração de ambiente para Ubuntu 16.04](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Configuração-de-ambiente-(Ubuntu-16.04))
-* [Configuração de ambiente para macOS Sierra](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Configuração-de-ambiente-(macOS-Sierra))
-
+* [Configuração de ambiente para Ubuntu 16.04](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Configuração-de-Ambiente---Ubuntu-16.04)
+* [Configuração de ambiente para macOS Sierra](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Configuração-de-Ambiente---MacOS-Sierra)
 ----
 **Apresentações**
 
