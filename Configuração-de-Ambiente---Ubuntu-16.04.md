@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|08/05/2017|1.0|Inserindo configuração de ambiente para o Ubuntu 16.04|Miguel Pimentel|
+|02/05/2017|1.0|Inserindo configuração de ambiente para o Ubuntu 16.04|Miguel Pimentel|
 
 # Configurando ambiente no Ubuntu 16.04
 
