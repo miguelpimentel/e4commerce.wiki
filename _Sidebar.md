@@ -16,7 +16,7 @@
 
 * [Proposta de Projeto](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Proposta-de-Projeto)
 
-* [Diagrama de Classe](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Diagrama-de-Classe)
+* [Diagrama de Classe](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Diagrama-de-Classe)
 
 * [Padrões GoF Relacionados ao Projeto]()
 
