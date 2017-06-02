@@ -5,7 +5,7 @@
 
 * [Arquitetura orientada a Componentes]()
 
-* [Rake]()
+* [Rake](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Rake)
 
 * [Componentes]()
 
