@@ -20,7 +20,7 @@
 
 * [Padrões GoF Relacionados ao Projeto]()
 
-* [Folha de Estilo](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Folha-de-Estilo)
+* [Folha de Estilo](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Folha-de-Estilo)
 
 ----
 **Configuração de Ambiente**
