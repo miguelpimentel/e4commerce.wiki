@@ -11,7 +11,7 @@
 ----
 **Artefatos**
 
-*[Proposta de projeto]()
+* [Proposta de projeto]()
 
 * [Modelo de Domínio]()
 
