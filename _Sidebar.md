@@ -1,34 +1,13 @@
 [[HOME]]
 
 ----
-**Engenharia de Requisitos**
+**Arquitetura**
 
-* [Elicitação](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Elicitia%C3%A7%C3%A3o-de-Requisitos)
+* [Arquitetura orientada a Componentes]()
 
-* [Modelagem](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Modelagem)
+* [Rake]()
 
-* [Análise](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Analise)
-
-* [Requisitos (SAFe)](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Requisitos-SAFe)
-
-* [NFR](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/NFR)
-
-----
-**Processo**
-
-* [Ciclo](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Ciclo)
-
-* [Metodologia](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Metodologia)
-
-* [Método de Desenvolvimento](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Metodo-de-Desenvolvimento)
-
-----
-**Organização**
-
-* [Papéis](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Papeis)
-
-* [Gerenciamento]()
-
+* [Componentes]()
 ----
 **Artefatos**
 
@@ -37,8 +16,6 @@
 * [Roadmap]()
 
 * [Diagrama de Classe]()
-
-* [Diagrama de Pacotes](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Diagrama-de-Pacotes)
 
 * [Padrões GRASP do Projeto]()
 
