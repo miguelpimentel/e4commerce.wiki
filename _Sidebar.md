@@ -10,6 +10,8 @@
 * [Componentes]()
 
 * [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O-Ruby-On-Rails)
+
+* [Framework x Gem](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Framework-x-Gem)
 ----
 **Artefatos**
 
