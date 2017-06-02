@@ -5,6 +5,11 @@
 # Proposta de projeto
 
 ## Introdução
+Um dos maiores problemas enfrentados por empresas com e-commerce era a confiança do cliente no processo de pagamentos, muitas vezes considerado inseguro e sujeito a falhas. Com os avanços em medidas de proteção ao usuário e sistemas mais preparados a ataques, hoje em dia grande parte das compras são feitas via internet.
+ 
+Entretanto, ainda existem algumas dúvidas e dificuldades para a implementação de tais sistemas de pagamentos online em softwares, principalmente de pequenas empresas, principalmente as realizadas via cartão de crédito, quando ainda é necessária a conversa do software dos empresários com empresas facilitadoras de transações comerciais como MasterCard e Visa.
+
+Uma boa solução a esse problema, é a criação de um framework onde desenvolvedores conseguiram utilizar um sistema que cria a possibilidade de transações comerciais via cartão de crédito ou ainda outras formas de pagamento, o que é a proposta desse projeto.
 
 ## Resumo da proposta
 
