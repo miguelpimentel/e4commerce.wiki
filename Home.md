@@ -2,7 +2,7 @@
 
 # Framework
 
-<p align="justify">
+
 # Equipe
 
 | Nome              | GitHub                                               |
