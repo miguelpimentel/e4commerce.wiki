@@ -3,25 +3,20 @@
 ----
 **Arquitetura**
 
+* [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O-Ruby-On-Rails)
+
+* [Framework x Gem](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Framework-x-Gem)
+
 * [Rake](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Rake)
 
 * [Componentes](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Componentes)
 
-* [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O-Ruby-On-Rails)
-
-* [Framework x Gem](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Framework-x-Gem)
 ----
 **Artefatos**
 
 * [Proposta de Projeto](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Proposta-de-Projeto)
 
-* [Modelo de Domínio]()
-
-* [Roadmap]()
-
-* [Diagrama de Classe]()
-
-* [Padrões GRASP do Projeto]()
+* [Diagrama de Classe](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Diagrama-de-Classe)
 
 * [Padrões GoF Relacionados ao Projeto]()
 
