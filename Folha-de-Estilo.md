@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|02/06/2017|0.1|Adição da folha de estilo|Miguel Pimentel|
+|02/06/2017|1.0|Adição da folha de estilo|Miguel Pimentel|
 
 # Introdução 
 
