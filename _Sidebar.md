@@ -13,7 +13,7 @@
 ----
 **Artefatos**
 
-* [Proposta de projeto](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Proposta_de_projeto)
+* [Proposta de Projeto](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Proposta-de-Projeto)
 
 * [Modelo de Domínio]()
 
