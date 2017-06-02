@@ -44,7 +44,7 @@ Para chamaria tarefa:
     $ bin/rails db:nothing
 
 
-### 3.Referências
+### 3. Referências
 
 * [RailsGuide](http://guides.rubyonrails.org/command_line.html#rake)
 
