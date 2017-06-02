@@ -8,7 +8,7 @@
 
 [![Screen Shot 2017-06-02 at 12.21.07.png](https://s23.postimg.org/u9o2dwpob/Screen_Shot_2017-06-02_at_12.21.07.png)](https://postimg.org/image/ikk2pxypj/)
 
-Strategy
+## Strategy
 
 [![Screen Shot 2017-06-02 at 12.20.49.png](https://s16.postimg.org/50kp31rz9/Screen_Shot_2017-06-02_at_12.20.49.png)](https://postimg.org/image/62uvllash/)
 
