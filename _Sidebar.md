@@ -9,7 +9,7 @@
 
 * [Componentes]()
 
-* [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O_Ruby_On_Rails)
+* [O Ruby on Rails](https://github.com/miguelpimentel/FrameworkDesenho/wiki/O-Ruby-On-Rails)
 ----
 **Artefatos**
 
