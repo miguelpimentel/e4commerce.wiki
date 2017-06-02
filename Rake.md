@@ -46,7 +46,7 @@ Para chamaria tarefa:
 
 ### 3.Referências
 
-* (RailsGuide)[http://guides.rubyonrails.org/command_line.html#rake]
+* [RailsGuide](http://guides.rubyonrails.org/command_line.html#rake)
 
 
 
