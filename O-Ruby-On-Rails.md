@@ -33,7 +33,7 @@ Ruby suporta:
 
 Já Ruby on Rails é um framework que facilita desenvolvimento de sites com base e estruturas pré-definidas. Ele utiliza como base a arquitetura MVC (Model-View-Controller).
 
-Rails é um meta-framework orientado a objeto e utiliza conceitos inovadores como a convenção, por exemplo, podemos adotar convenções de nomes em que o nome da tabela do banco de dados sempre será o plural da classe, o que lhe oferece simplicidade produtividade e satisfação do desenvolvedor.
+Rails também é considerado um meta-framework orientado a objeto e utiliza conceitos inovadores como a convenção, por exemplo, podemos adotar convenções de nomes em que o nome da tabela do banco de dados sempre será o plural da classe, o que lhe oferece simplicidade produtividade e satisfação do desenvolvedor.
 
 ## 2. Referências
 
