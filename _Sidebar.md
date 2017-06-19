@@ -16,6 +16,8 @@
 
 * [Componentes](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Componentes)
 
+* [Hot spots & Frozen spots]()
+
 ----
 **Artefatos**
 
