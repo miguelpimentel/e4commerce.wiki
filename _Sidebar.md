@@ -3,7 +3,7 @@
 **Metodologia**
 
 * [Scrum]()
-* [Sprint 1]()
+* [Sprint 1](https://github.com/miguelpimentel/e4commerce/wiki/Scrum)
 
 ----
 **Arquitetura**
