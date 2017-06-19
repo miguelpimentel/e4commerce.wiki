@@ -5,7 +5,7 @@
 ## Revisão da Sprint  1
 
 Esta sprint teve como objetivo o desenvolvimento do framework a partir da reutilização de aspectos pertinentes 
-à [Fábrica de massas - Chef Nery](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery)
+à [Fábrica de massas - Chef Nery](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery). A sprint começou no dia 12/06 e tem como encerramento o dia 23/06.
 
 ### Papéis
 
@@ -20,21 +20,20 @@ Esta sprint teve como objetivo o desenvolvimento do framework a partir da reutil
 | [Matheus Andrade](https://github.com/mateus-andrade)   | Desenvolvedor |
 | [Miguel Pimentel](https://github.com/miguelpimentel)   |  Desenvolvedor/ Scrum Master |
 
-
 Destaca-se que por se tratar de um produto do time, todos atuam como Product Owner(PO)
 
 ### Histórias:
 
-Plugin(Pagseguro) - Gustavo e Miguel
+Integrar pagamento via cartão de crédito - Gustavo e Miguel
 Planning Poker:
 
-Gem (Boleto) - Felipe e Geovanni
+Integrar pagamento via boleto bancário - Felipe e Geovanni
 Planning Poker:
 
-Rake do pagamento (Boleto e PagSeguro) - Mateus e Eduardo
+Possibilitar diferentes formas de pagamento - Mateus e Eduardo
 Planning Poker:
 
-Rake do produto - Harrison e Daniel
+Criar estrutura de pagamento - Harrison e Daniel
 Planning Poker:
 
 ### Histórias finalizadas:
