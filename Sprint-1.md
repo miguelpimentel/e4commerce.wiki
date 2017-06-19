@@ -21,7 +21,7 @@ Esta sprint teve como objetivo o desenvolvimento do framework a partir da reutil
 | [Miguel Pimentel](https://github.com/miguelpimentel)   |  Desenvolvedor/ Scrum Master |
 
 
-Obs: Destaca-se que por se tratar de um produto do time, todos atuam como Product Owner(PO)
+Destaca-se que por se tratar de um produto do time, todos atuam como Product Owner(PO)
 
 ### Histórias:
 
