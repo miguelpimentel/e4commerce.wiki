@@ -20,7 +20,7 @@
 
 * [Diagrama de Classe](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Diagrama-de-Classe)
 
-* [Padrões GoF Relacionados ao Projeto]()
+* [Padrões GoF Relacionados ao Projeto](https://github.com/miguelpimentel/e4commerce/wiki/Padrões-GoF-Relacionados-ao-Projeto)
 
 * [Folha de Estilo](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Folha-de-Estilo)
 
