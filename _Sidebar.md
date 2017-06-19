@@ -2,8 +2,8 @@
 
 **Metodologia**
 
-* [Scrum]()
-* [Sprint 1](https://github.com/miguelpimentel/e4commerce/wiki/Scrum)
+* [Scrum](https://github.com/miguelpimentel/e4commerce/wiki/Scrum)
+* [Sprint 1](https://github.com/miguelpimentel/e4commerce/wiki/Sprint-1)
 
 ----
 **Arquitetura**
