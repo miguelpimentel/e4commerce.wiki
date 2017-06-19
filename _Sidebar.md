@@ -16,7 +16,7 @@
 
 * [Componentes](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Componentes)
 
-* [Hot spots & Frozen spots]()
+* [Hot spots & Frozen spots](https://github.com/miguelpimentel/e4commerce/wiki/Hot-Spot-&-Frozen-Spot)
 
 ----
 **Artefatos**
