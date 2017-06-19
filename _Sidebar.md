@@ -14,6 +14,8 @@
 ----
 **Artefatos**
 
+* [Diagrama de Fishbone](https://github.com/miguelpimentel/e4commerce/wiki/Diagrama-de-Fishbone)
+
 * [Proposta de Projeto](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Proposta-de-Projeto)
 
 * [Diagrama de Classe](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Diagrama-de-Classe)
