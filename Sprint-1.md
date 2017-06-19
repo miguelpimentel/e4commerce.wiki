@@ -25,21 +25,25 @@ Destaca-se que por se tratar de um produto do time, todos atuam como Product Own
 ### Histórias:
 
 Integrar pagamento via cartão de crédito - Gustavo e Miguel
+
 Planning Poker: 7
 
 Eu como desenvolvedor desejo ser capaz de criar de forma simples e fácil o pagamento via cartão de crédito, para que assim o usuário possa realizar pagamento.
 
 Integrar pagamento via boleto bancário - Felipe e Geovanni
+
 Planning Poker: 7
 
 Eu como desenvolvedor desejo ser capaz de criar de forma simples e fácil o pagamento via boleto bancário, para que assim o usuário tenha a possibilidade de pagamento em algum banco ou lotérica.
 
 Possibilitar diferentes formas de pagamento - Mateus e Eduardo
+
 Planning Poker: 7
 
 Eu como desenvolvedor desejo ser capaz de escolher via linha de comando a possibilidade de pagamento desejada, para que assim possa escolher a melhor forma de pagamento de acordo com o contexto.
 
 Criar estrutura de pagamento - Harrison e Daniel
+
 Planning Poker: 7
 
 Eu como desenvolvedor desejo ser capaz de criar a estrutura necessária para o desenvolvimento de produto, para que assim economize tempo em uma tarefa bastante comum.
