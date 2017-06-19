@@ -1,5 +1,10 @@
 [[HOME]]
 
+**Metodologia**
+
+* [Scrum]()
+* [Sprint 1]()
+
 ----
 **Arquitetura**
 
