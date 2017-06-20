@@ -1,6 +1,6 @@
 ***
 
-# Framework
+# e4commerce
 
 A proposta resume-se a criação de um framework para ser utilizado em projetos que envolvem e-commerce, de forma a oferecer diversas vantagens para quem utilizá-lo.
 
