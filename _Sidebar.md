@@ -31,7 +31,7 @@
 
 * [Folha de Estilo](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Folha-de-Estilo)
 
-* [Manual de uso]()
+* [Manual de Uso]()
 
 ----
 **Configuração de Ambiente**
