@@ -1,5 +1,9 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|02/06/2017|1.0|Inserindo versão 1.0|Miguel Pimentel|
 
 
+## Versão 1.0
 
 Após a instalação, você estará pronto para utilizar o framework.
 
