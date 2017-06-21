@@ -31,7 +31,7 @@
 
 * [Folha de Estilo](https://github.com/miguelpimentel/FrameworkDesenho/wiki/Folha-de-Estilo)
 
-* [Manual de Uso]()
+* [Manual de Uso](https://github.com/miguelpimentel/e4commerce/wiki/Manual-de-Uso)
 
 ----
 **Configuração de Ambiente**
