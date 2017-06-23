@@ -230,3 +230,8 @@ No console, para gerar uma model de Sapatos, digite:
 ```shell
 rake product:generate_model[Sapato,E4CProduct,cor,tamanho]
 ```
+
+Também é possível criar outras models a partir de outros tipos de produtos e adicionar quantos atributos for necessário para a model.
+```shell
+rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
+```
