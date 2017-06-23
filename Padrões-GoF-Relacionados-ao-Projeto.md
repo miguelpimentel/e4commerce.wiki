@@ -29,17 +29,20 @@ Pode-se enxergar nas imagens abaixo que o Strategy é o padrão mais aparente no
 * Polimorfismo - (Polymorphism)
 
 O Polimorfimo foi aplicado duas vezes, sempre relacionado com o padrão GoF strategy. No caso, pode ser encontrado em BacnkBillet e suas classes filhas e também em E4CPayment.
+
 Caminho: lib/e4commerce
 
 
 * Alta coesão - (High Cohesion)
 
 A alata coesão foi aplicada principalmente em relação aos boleto, no qual, as classes específicas de cada boleto podem ser vistas dessas forma. Além disso, essas classes funcionam diferente uma das outras, no caso implementam o boleto de forma diferente. Por este motivo, foi utilizado o strategy.
+
 Caminho: lib/e4commerce
 
 * Baixo acoplamento - (Low Coupling)
 
 O baixo acoplamento pode ser encontrado na classe E4CPayment.
+
 Caminho: lib/e4commerce
 
 
