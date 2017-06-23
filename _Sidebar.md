@@ -4,6 +4,7 @@
 
 * [Scrum](https://github.com/miguelpimentel/e4commerce/wiki/Scrum)
 * [Sprint 1](https://github.com/miguelpimentel/e4commerce/wiki/Sprint-1)
+* [Quadro de Conhecimento](https://docs.google.com/spreadsheets/d/1XggqchYdxLA4pW76GwC9FDtNCBECEWjpIDhyIkwRoMo/edit#gid=0)
 
 ----
 **Arquitetura**
