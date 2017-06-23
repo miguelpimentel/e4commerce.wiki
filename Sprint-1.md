@@ -1,6 +1,8 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |19/06/2017|0.1|Adição da Sprint 1|Miguel Pimentel|
+|23/06/2017|0.1|Adição da Retrospectiva, pontos positivos e nagativos|Miguel Pimentel|
+
 
 ## Revisão da Sprint  1
 
@@ -58,12 +60,20 @@ Ainda não finalizada
 
 ### Pontos positivos
 
-Ainda não finalizada
+* Colaboração entre os membros da equipe
+* Maior maturidade em relação ao Ruby on Rails (RoR)
+* Alta frequência de deploy(Empacotamento)
+* Alta aceitação do projeto mais de 1000 downloads
+* Possibilidade de crescimento
 
-### Pontos a melhorar
+### Pontos negativos
 
-Ainda não finalizada
+* Alteração do escopo
+* Falta de tempo para trabalhar no projeto para alguns integrantes
+* Projeto com certa dificuldade
 
 ### Ações para melhoria
 
-Ainda não finalizada
+* Daily meetings mais consistentes 
+* Adição de novos contribuintes
+
