@@ -85,6 +85,8 @@ require "pagseguro"
 end
 ```
 
+O usuário ao implementar a gem precisa utilizar a classe PagSeguroPayment como E4Commerce::PagSeguroPayment.create_payment("pagamento herdado","email","token")
+
 #### Notificações
 
 O PagSeguro irá notificar a URL presente no processo de checkout. Isso acontecerá por meio PagSeguro::PaymentRequest#notification_url. Esta URL irá receber o código da notificação e tipo de notificação, e partir disso pode-se ter informações mais detalhadas sobre o pagamento. 
