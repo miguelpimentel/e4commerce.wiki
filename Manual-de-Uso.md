@@ -17,9 +17,9 @@ São fornecidadas várias serviços, tais como criar requisições de pagamento,
 
 Para ter acesso a essas funcionalidades, você deve primeiramente executar o comando:
 
-'''ruby
+```ruby
 rake pagseguro["seu_token", "seu_email"]
-'''
+```
 
 Como resultado, será cria criados os arquivos:
 
@@ -34,9 +34,9 @@ São fornecidadas várias serviços, tais como criar requisições de pagamento,
 
 Para ter acesso a essas funcionalidades, você deve primeiramente executar o comando:
 
-'''ruby
+```ruby
 rake pagseguro["seu_token", "seu_email"]
-'''
+```
 
 Como resultado, será cria criados os arquivos:
 
