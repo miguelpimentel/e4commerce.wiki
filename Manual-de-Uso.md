@@ -15,9 +15,9 @@ São fornecidadas várias serviços, tais como criar requisições de pagamento,
 
 Para ter acesso a essas funcionalidades, você deve primeiramente executar o comando:
 
-```ruby
+'''ruby
 rake pagseguro["seu_token", "seu_email"]
-```
+'''
 
 Como resultado, será cria criados os arquivos:
 
@@ -32,7 +32,7 @@ Para realizar um requisão de pagamento, é necessário instanciar a classe PagS
 
 
 
-```ruby
+'''ruby
 module E4commerce
 
 require "pagseguro"
@@ -244,20 +244,23 @@ Para criar uma classe com propriedades específicas você precisa herdar da clas
 
 your_product_class < E4commerce::E4CProduct 
 
-'
+'''
 
 Outra forma, pode ser a partir da utização do rake: 
 
 ###### Utilização
+
 No console, para gerar uma model de Sapatos, digite:
-```shell
+
+'''shell
 rake product:generate_model[Sapato,E4CProduct,cor,tamanho]
-```
+''
 
 Também é possível criar outras models a partir de outros tipos de produtos e adicionar quantos atributos for necessário para a model.
-```shell
+
+'''shell
 rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
-```
+'''
 
 você pode realizar a sobreescrita do método initialize, por exemplo
 
@@ -276,6 +279,6 @@ def initialize(title, serial_number, brand, unit_price, color, size)
 			@size = size
 end
 
-
+'''
 
 
