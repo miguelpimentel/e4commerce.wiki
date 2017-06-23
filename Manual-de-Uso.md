@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |02/06/2017|1.0|Inserindo versão 1.0|Miguel Pimentel|
-
+|22/06/2017|1.1|Inserindo funções do PagSeguro|Daniel Moura e Gustavo Lopes|
 
 ## Versão 1.0
 
@@ -31,53 +31,55 @@ Para realizar um requisão de pagamento, é necessário instanciar a classe PagS
 
 
 ```ruby
-class CheckoutController < ApplicationController
-  def create
-    # O modo como você irá armazenar os produtos que estão sendo comprados
-    # depende de você. Neste caso, temos um modelo Order que referência os
-    # produtos que estão sendo comprados.
-    order = Order.find(params[:id])
+module E4commerce
 
-    payment = PagSeguro::PaymentRequest.new
+require "pagseguro"
 
-    # Você também pode fazer o request de pagamento usando credenciais
-    # diferentes, como no exemplo abaixo
+    class PagSeguroPayment
 
-    payment = PagSeguro::PaymentRequest.new(email: 'abc@email', token: 'token')
+        # Email and token for different profiles to authenticate paymeny
+        # e4c_payment, class must inheritate from E4commerce::E4CPayment
+        def self.create_payment(e4c_payment, email, token)
+            
+            payment = PagSeguro::PaymentRequest.new
 
-    payment.reference = order.id
-    payment.notification_url = notifications_url
-    payment.redirect_url = processing_url
+            payment = PagSeguro::PaymentRequest.new(email: email, token: token)
 
-    order.products.each do |product|
-      payment.items << {
-        id: product.id,
-        description: product.title,
-        amount: product.price,
-        weight: product.weight
-      }
+            payment.reference = order.id
+            payment.notification_url = notifications_url
+            payment.redirect_url = processing_url
+
+            e4c_payment.product_list.each do |product|
+              payment.items << {
+                description: product.title,
+                id: product.serial_number,
+                amount: product.unit_price
+              }
+            end
+
+            response = payment.register
+
+            if response.errors.any?
+              raise response.errors.join("\n")
+            else
+              redirect_to response.url
+            end
+        end
+    
+        def self.create_notification(notification_code_param)
+            transaction = PagSeguro::Transaction.find_by_notification_code(params[:notification_code_param])
+
+            if transaction.errors.empty?
+              # Processa a notificação. A melhor maneira de se fazer isso é realizar
+              # o processamento em background. Uma boa alternativa para isso é a
+              # biblioteca Sidekiq.
+            end
+
+            render nothing: true, status: 200
+        end
+
     end
 
-    # Caso você precise passar parâmetros para a api que ainda não foram
-    # mapeados na gem, você pode fazer de maneira dinâmica utilizando um
-    # simples hash.
-    payment.extra_params << { paramName: 'paramValue' }
-    payment.extra_params << { senderBirthDate: '07/05/1981' }
-    payment.extra_params << { extraAmount: '-15.00' }
-
-    response = payment.register
-
-    # Caso o processo de checkout tenha dado errado, lança uma exceção.
-    # Assim, um serviço de rastreamento de exceções ou até mesmo a gem
-    # exception_notification poderá notificar sobre o ocorrido.
-    #
-    # Se estiver tudo certo, redireciona o comprador para o PagSeguro.
-    if response.errors.any?
-      raise response.errors.join("\n")
-    else
-      redirect_to response.url
-    end
-  end
 end
 ```
 
