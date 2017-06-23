@@ -43,4 +43,5 @@
 
 * [OpenUp](https://docs.google.com/presentation/d/174xW5_VgZnE24m7mFMH8wjJVOanOPE8Nt_c46mgj2AI/pub?start=false&loop=false&delayms=3000)
 * [Proxy e Facade](https://docs.google.com/presentation/d/17gw5XO2ImpnslMCl-8lBb2FsrNylrURmpf38OX29h6c/pub?start=false&loop=false&delayms=3000)
-* [Entrega 1](https://docs.google.com/presentation/d/1hviCGgFolhCewNTt4aPEHUh2o_kymX7buTMSCG_fuHE/pub?start=false&loop=false&delayms=3000)
+* [Apresentação 1 - Fábrica de Massas](https://docs.google.com/presentation/d/1hviCGgFolhCewNTt4aPEHUh2o_kymX7buTMSCG_fuHE/pub?start=false&loop=false&delayms=3000)
+* [Apresentação 2 - E4Commerce](https://docs.google.com/presentation/d/1x823NvLIk7fEYbLmn1O7Zf7zN_vklX6cEdD4Ta_qgNo/pub?start=false&loop=false&delayms=3000)
