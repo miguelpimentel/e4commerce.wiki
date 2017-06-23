@@ -265,20 +265,17 @@ rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
 você pode realizar a sobreescrita do método initialize, por exemplo
 
 '''ruby
-
 	attr_accessor :color
 	attr_accessor :size
 
 
-def initialize(title, serial_number, brand, unit_price, color, size)
-			@title = title
-			@serial_number = serial_number
-			@brand = brand
-			@unit_price = unit_price
-			@color = color
-			@size = size
-end
-
+   def initialize(title, serial_number, brand, unit_price, color, size)
+        @title = title
+	@serial_number = serial_number
+	@brand = brand
+	@unit_price = unit_price
+	@color = color
+	@size = size
+   end
 '''
-
 
