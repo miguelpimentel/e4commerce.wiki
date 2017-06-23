@@ -39,11 +39,10 @@ Caminho: lib/e4commerce
 
 * Baixo acoplamento - (Low Coupling)
 
-O alto acoplamento pode ser pelas classes que sobrescever os métodos abstratos da classe E4CPayment.
+O baixo acoplamento pode ser encontrado na classe E4CPayment.
 Caminho: lib/e4commerce
 
 
 * Especialista -(Information Expert)
 
 Pode se obsservar este padrão nas classes filhas de BankBillet e PagSeguroPayment, no qual, as classe possuem as informações necessárias.
-
