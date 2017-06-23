@@ -3,6 +3,7 @@
 |02/06/2017|1.0|Inserindo versão 1.0|Miguel Pimentel|
 |22/06/2017|1.1|Inserindo funções do PagSeguro|Daniel Moura e Gustavo Lopes|
 |23/06/2017|1.2|Inserindo funções de geração de models|Eduardo Gomes e Mateus Andrade|
+|23/06/2017|1.3|Atualizando funcionamento da Models dos Produtos|Miguel Pimentel|
 
 
 ## Versão 1.0
