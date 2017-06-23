@@ -223,9 +223,30 @@ end
   end
 ```
 
-#### Criação de Models de Produtos com Rake
+#### Models de Produtos
 
 O E4Commerce possui a funcionalidade criar Models que Herdam de Classes como o E4CProduct, que é uma classe abstrata criada na aplicação. A partir de rake é possível definir tasks que geram uma model com quantos atributos o usuário precisar, ainda validando entradas de nomes de classes.
+
+A classe E4CProduct apresenta uma interface genérica para produtos, ele contém os seguintes atributos
+
+'''ruby 
+
+		attr_accessor :title
+		attr_accessor :serial_number
+		attr_accessor :brand
+		attr_accessor :unit_price
+
+'''
+
+Para criar uma classe com propriedades específicas você precisa herdar da classe E4CProduct
+
+'''ruby
+
+your_product_class < E4commerce::E4CProduct 
+
+'
+
+Outra forma, pode ser a partir da utização do rake: 
 
 ###### Utilização
 No console, para gerar uma model de Sapatos, digite:
@@ -237,3 +258,24 @@ Também é possível criar outras models a partir de outros tipos de produtos e 
 ```shell
 rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
 ```
+
+você pode realizar a sobreescrita do método initialize, por exemplo
+
+'''ruby
+
+	attr_accessor :color
+	attr_accessor :size
+
+
+def initialize(title, serial_number, brand, unit_price, color, size)
+			@title = title
+			@serial_number = serial_number
+			@brand = brand
+			@unit_price = unit_price
+			@color = color
+			@size = size
+end
+
+
+
+
