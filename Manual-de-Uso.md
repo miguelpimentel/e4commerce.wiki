@@ -4,6 +4,7 @@
 |22/06/2017|1.1|Inserindo funções do PagSeguro|Daniel Moura e Gustavo Lopes|
 |23/06/2017|1.2|Inserindo funções de geração de models|Eduardo Gomes e Mateus Andrade|
 |23/06/2017|1.3|Atualizando funcionamento da Models dos Produtos|Miguel Pimentel|
+|23/06/2017|1.4|Atualizando parte do PagSeguro| Gustavo Lopes, Daniel Moura, Harrison Pedro|
 
 
 ## Versão 1.0
@@ -27,22 +28,39 @@ pagseguro.rb
 No caso, seu token e email estão associados a sua conta
 [PagSeguro](https://pagseguro.uol.com.br/preferencias/integracoes.jhtml#rmcl)
 
-#### Pagamentos
+### Pagamento com cartão de crédito via PagSeguro
 
-Para realizar um requisão de pagamento, é necessário instanciar a classe PagSeguro. Para boas práticas, isso deverá ser feito em sua controller de checkout.
+São fornecidadas várias serviços, tais como criar requisições de pagamento, consultar transações por código, consultar transações por intervalos de datas, consultar transações abandonadas, receber notificações, enviar estorno de transações e cancelar transações.
 
-
+Para ter acesso a essas funcionalidades, você deve primeiramente executar o comando:
 
 '''ruby
+rake pagseguro["seu_token", "seu_email"]
+'''
+
+Como resultado, será cria criados os arquivos:
+
+pagseguro.rb
+
+No caso, seu token e email estão associados a sua conta
+[PagSeguro](https://pagseguro.uol.com.br/preferencias/integracoes.jhtml#rmcl)
+
+#### Pagamentos
+
+Para realizar um requisão de pagamento, é necessário instanciar a classe PagSeguroPayment em sua controller de checkout.
+
+'''ruby
+
 module E4commerce
 
 require "pagseguro"
+require "e4commerce"
 
-    class PagSeguroPayment
+    class PagSeguroPayment < E4commerce::E4CPayment
 
         # Email and token for different profiles to authenticate paymeny
         # e4c_payment, class must inheritate from E4commerce::E4CPayment
-        def self.create_payment(e4c_payment, email, token)
+        def create_payment(e4c_payment, email, token)
             
             payment = PagSeguro::PaymentRequest.new
 
@@ -68,8 +86,21 @@ require "pagseguro"
               redirect_to response.url
             end
         end
+
+        def calculate_total(product_list)
+          total = 0
+          product_list.each do |product|
+             total += product.unit_price
+          end
+
+          total
+        end
     
-        def self.create_notification(notification_code_param)
+        def add_product(product)
+           self.product_list << product
+        end
+
+        def create_notification(notification_code_param)
             transaction = PagSeguro::Transaction.find_by_notification_code(params[:notification_code_param])
 
             if transaction.errors.empty?
@@ -84,21 +115,29 @@ require "pagseguro"
     end
 
 end
+
 ```
 
-O usuário ao implementar a gem precisa utilizar a classe PagSeguroPayment como E4Commerce::PagSeguroPayment.create_payment("pagamento herdado","email","token")
+O usuário ao instalar a gem precisa utilizar a classe PagSeguroPayment e instanciar um objeto e seguir os passos: 
+
+'''ruby
+
+pagamento = E4Commerce::PagSeguroPayment.new
+pagamento.add_product(product)
+pagamento.calculate_total(pagamento.product_list)
+pagamento.create_payment("pagamento herdado","email","token")
+
+```
 
 #### Notificações
 
 O PagSeguro irá notificar a URL presente no processo de checkout. Isso acontecerá por meio PagSeguro::PaymentRequest#notification_url. Esta URL irá receber o código da notificação e tipo de notificação, e partir disso pode-se ter informações mais detalhadas sobre o pagamento. 
 
 
-```ruby
-class NotificationsController < ApplicationController
-  skip_before_filter :verify_authenticity_token, only: :create
+''' ruby
 
-  def create
-    transaction = PagSeguro::Transaction.find_by_notification_code(params[:notificationCode])
+  def create_notification(notification_code)
+    transaction = PagSeguro::Transaction.find_by_notification_code(notification_code)
 
     if transaction.errors.empty?
       # Processa a notificação. A melhor maneira de se fazer isso é realizar
@@ -108,120 +147,7 @@ class NotificationsController < ApplicationController
 
     render nothing: true, status: 200
   end
-end
-```
-### Consultas
 
-
-* Transações abandonadas
-
-Para ter acesso ao número de transações, e o histórico de transações abandonadas
-
-report = PagSeguro::Transaction.find_abandoned
-
-while report.next_page?
-  report.next_page!
-  puts "=> Page #{report.page}"
-
-  abort "=> Errors: #{report.errors.join("\n")}" unless report.valid?
-
-  puts "=> Report was created at: #{report.created_at}"
-  puts
-
-  report.transactions.each do |transaction|
-    puts "=> Abandoned transaction"
-    puts "   created at: #{transaction.created_at}"
-    puts "   code: #{transaction.code}"
-    puts "   type_id: #{transaction.type_id}"
-    puts "   gross amount: #{transaction.gross_amount}"
-    puts
-  end
-end
-
-* Histórico de transações
-
-Para ter acesso ao histórico de transações
-
-```ruby
-report = PagSeguro::Transaction.find_by_date
-
-while report.next_page?
-  report.next_page!
-  puts "== Page #{report.page}"
-  abort "=> Errors: #{report.errors.join("\n")}" unless report.valid?
-  puts "Report created on #{report.created_at}"
-  puts
-
-  report.transactions.each do |transaction|
-    puts "=> Transaction"
-    puts "   created_at: #{transaction.created_at}"
-    puts "   code: #{transaction.code}"
-    puts "   cancellation_source: #{transaction.cancellation_source}"
-    puts "   payment method: #{transaction.payment_method.type}"
-    puts "   gross amount: #{transaction.gross_amount}"
-    puts "   updated at: #{transaction.updated_at}"
-    puts
-  end
-end
-```
-
-
-* Histórico de status de Transações
-
-Histórico de mudança de status em transações
-
-```ruby
-response = PagSeguro::Transaction.find_status_history("transaction_code")
-
-response.each do |status|
-  puts "STATUS:"
-  puts "  code: #{status.code}"
-  puts "  date: #{status.date}"
-  puts "  notification_code: #{status.notification_code}"
-end
-```
-
-* Opções de Parcelamento
-
-As opções de parcelamento para um valor específico
-
-```ruby
-installments = PagSeguro::Installment.find("100.00")
-
-puts "=> INSTALLMENTS"
-puts
-installments.each do |installment|
-  puts installment.inspect
-end
-
-visa_installments = PagSeguro::Installment.find("100.00", "visa")
-
-puts
-puts "=> VISA INSTALLMENTS"
-puts
-visa_installments.each do |installment|
-  puts installment.inspect
-end
-```
-
-#### Modelos de Aplicações
-
-* Estorno de Transações
-
-É possível estornar o clientes para os seguintes casos: Produto Pago(3), Disponível(4) e Em disputa(5)
-
-```ruby
-  refund = PagSeguro::Refund.new
-  refund.transaction_code = "D5D5BE444148407891E497B421975599"
-
-  response = refund.register
-
-  if response.errors.any?
-    puts response.errors.join("\n")
-  else
-    puts "=> REFUND RESPONSE"
-    puts response.result
-  end
 ```
 
 #### Models de Produtos
