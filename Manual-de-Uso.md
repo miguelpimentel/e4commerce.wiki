@@ -51,7 +51,7 @@ Para realizar um requisão de pagamento, é necessário instanciar a classe PagS
 
 O usuário ao instalar a gem precisa utilizar a classe PagSeguroPayment e instanciar um objeto e seguir os passos: 
 
-'''ruby
+```ruby
 # user's checkout controller code
 pagamento = E4Commerce::PagSeguroPayment.new
 pagamento.add_product(product)
@@ -67,7 +67,7 @@ Ou ele pode personalizar seu pagamento herdando da classe abstrata E4CPayment, q
 O PagSeguro irá notificar a URL presente no processo de checkout. Isso acontecerá por meio PagSeguro::PaymentRequest#notification_url. Esta URL irá receber o código da notificação e tipo de notificação, e partir disso pode-se ter informações mais detalhadas sobre o pagamento. 
 
 
-''' ruby
+``` ruby
 
   def create_notification(notification_code)
     transaction = PagSeguro::Transaction.find_by_notification_code(notification_code)
