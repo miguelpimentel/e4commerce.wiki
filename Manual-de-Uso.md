@@ -229,22 +229,18 @@ O E4Commerce possui a funcionalidade criar Models que Herdam de Classes como o E
 
 A classe E4CProduct apresenta uma interface genérica para produtos, ele contém os seguintes atributos
 
-'''ruby 
-
-		attr_accessor :title
-		attr_accessor :serial_number
-		attr_accessor :brand
-		attr_accessor :unit_price
-
-'''
+```ruby 
+	attr_accessor :title
+	attr_accessor :serial_number
+	attr_accessor :brand
+	attr_accessor :unit_price
+```
 
 Para criar uma classe com propriedades específicas você precisa herdar da classe E4CProduct
 
-'''ruby
-
-your_product_class < E4commerce::E4CProduct 
-
-'''
+```ruby
+       your_product_class < E4commerce::E4CProduct 
+```
 
 Outra forma, pode ser a partir da utização do rake: 
 
@@ -252,19 +248,19 @@ Outra forma, pode ser a partir da utização do rake:
 
 No console, para gerar uma model de Sapatos, digite:
 
-'''shell
-rake product:generate_model[Sapato,E4CProduct,cor,tamanho]
-''
+```shell
+      rake product:generate_model[Sapato,E4CProduct,cor,tamanho]
+```
 
 Também é possível criar outras models a partir de outros tipos de produtos e adicionar quantos atributos for necessário para a model.
 
-'''shell
-rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
-'''
+```shell
+     rake product:generate_model[Camiseta,AnotherProduct,listras,tamanho,gola]
+```
 
 você pode realizar a sobreescrita do método initialize, por exemplo
 
-'''ruby
+```ruby
 	attr_accessor :color
 	attr_accessor :size
 
@@ -277,5 +273,4 @@ você pode realizar a sobreescrita do método initialize, por exemplo
 	@color = color
 	@size = size
    end
-'''
-
+```
