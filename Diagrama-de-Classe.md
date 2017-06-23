@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |02/07/2017|1.0|Criação da primeira versão do diagrama|Mateus Andrade|
-|02/07/2017|2.0|Criação da segunda versão do diagrama|Miguel Pimentel|
+|23/07/2017|2.0|Criação da segunda versão do diagrama|Miguel Pimentel|
 
 ## Versão 1.0
 
