@@ -2,6 +2,8 @@
 |:----:|:------:|:---------:|:-----:|
 |02/06/2017|1.0|Inserindo versão 1.0|Miguel Pimentel|
 |22/06/2017|1.1|Inserindo funções do PagSeguro|Daniel Moura e Gustavo Lopes|
+|23/06/2017|1.2|Inserindo funções de geração de models|Eduardo Gomes e Mateus Andrade|
+
 
 ## Versão 1.0
 
@@ -218,3 +220,13 @@ end
     puts response.result
   end
 ```ruby
+
+#### Criação de Models de Produtos com Rake
+
+O E4Commerce possiu a funcionalidade criar Models que Herdam de Classes como o EC4Product, que é uma classe abstrata criada na aplicação. A partir de rake é possível definir tasks que geram uma model com quantos atributos o usuário precisar, ainda validando entradas de nomes de classes.
+
+###### Utilização
+No console, para gerar uma model de Sapatos, digite:
+```shell
+rake product:generate_model[Sapato,EC4Product,cor,tamanho]
+```
