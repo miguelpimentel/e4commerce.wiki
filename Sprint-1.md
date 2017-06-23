@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/06/2017|0.1|Adição da Sprint 1|Miguel Pimentel|
-|23/06/2017|0.1|Adição da Retrospectiva, pontos positivos e nagativos|Miguel Pimentel|
+|19/06/2017|1.0|Adição da Sprint 1|Miguel Pimentel|
+|23/06/2017|1.1|Adição da Retrospectiva, pontos positivos e nagativos|Miguel Pimentel|
 
 
 ## Revisão da Sprint  1
