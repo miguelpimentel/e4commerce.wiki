@@ -49,85 +49,18 @@ No caso, seu token e email estão associados a sua conta
 
 Para realizar um requisão de pagamento, é necessário instanciar a classe PagSeguroPayment em sua controller de checkout.
 
-'''ruby
-
-module E4commerce
-
-require "pagseguro"
-require "e4commerce"
-
-    class PagSeguroPayment < E4commerce::E4CPayment
-
-        # Email and token for different profiles to authenticate paymeny
-        # e4c_payment, class must inheritate from E4commerce::E4CPayment
-        def create_payment(e4c_payment, email, token)
-            
-            payment = PagSeguro::PaymentRequest.new
-
-            payment = PagSeguro::PaymentRequest.new(email: email, token: token)
-
-            payment.reference = order.id
-            payment.notification_url = notifications_url
-            payment.redirect_url = processing_url
-
-            e4c_payment.product_list.each do |product|
-              payment.items << {
-                description: product.title,
-                id: product.serial_number,
-                amount: product.unit_price
-              }
-            end
-
-            response = payment.register
-
-            if response.errors.any?
-              raise response.errors.join("\n")
-            else
-              redirect_to response.url
-            end
-        end
-
-        def calculate_total(product_list)
-          total = 0
-          product_list.each do |product|
-             total += product.unit_price
-          end
-
-          total
-        end
-    
-        def add_product(product)
-           self.product_list << product
-        end
-
-        def create_notification(notification_code_param)
-            transaction = PagSeguro::Transaction.find_by_notification_code(params[:notification_code_param])
-
-            if transaction.errors.empty?
-              # Processa a notificação. A melhor maneira de se fazer isso é realizar
-              # o processamento em background. Uma boa alternativa para isso é a
-              # biblioteca Sidekiq.
-            end
-
-            render nothing: true, status: 200
-        end
-
-    end
-
-end
-
-```
-
 O usuário ao instalar a gem precisa utilizar a classe PagSeguroPayment e instanciar um objeto e seguir os passos: 
 
 '''ruby
-
+# user's checkout controller code
 pagamento = E4Commerce::PagSeguroPayment.new
 pagamento.add_product(product)
 pagamento.calculate_total(pagamento.product_list)
 pagamento.create_payment("pagamento herdado","email","token")
 
 ```
+
+Ou ele pode personalizar seu pagamento herdando da classe abstrata E4CPayment, que é uma classe abstrata com alguns métodos e não usando diretamente o PagSeguro.
 
 #### Notificações
 
