@@ -14,8 +14,6 @@ Este documento visa apresentar os padrões GOF existentes no diagrama de classes
 
 Pode-se enxergar nas imagens abaixo que o Strategy é o padrão mais aparente no projeto, já que os hot-spots basicamente utilizam desse padrão, a fim de permitir que o usuário adapte as classes do jeito que ele bem entender.
 
-IMAGEM AQUI
-
 ![Strategy para produtos](http://i.imgur.com/5lHGUHI.png)
 
 ![Strategy para tipos de pagamento](http://i.imgur.com/crt54mH.png)
