@@ -48,8 +48,10 @@ No caso, seu token e email estão associados a sua conta
 
 ### Pagamento via boleto bancário
 Para realizar um requisição de pagamento, é necessário instanciar uma das classes filhas[ItauBillet, BradescoBillet...] da classe BankBilet em sua controller de checkout, e também instanciar um objeto da classe Client provendo todas as informações requeridas ao inicializa-lo.
+
 As informações necessárias ao instanciar um objeto cliente são:
 cedente, documento_cedente, sacado, sacado_documento, valor, agencia, conta_corrente, convenio, numero_documento, data_vencimento, data_documento, instrucao1, instrucao2, instrucao3 e sacado_endereco.
+
 O usuário ao instalar a gem e instanciar um objeto e seguir os passos: 
 
 ```ruby
