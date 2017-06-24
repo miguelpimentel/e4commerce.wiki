@@ -5,6 +5,7 @@
 |23/06/2017|1.2|Inserindo funções de geração de models|Eduardo Gomes e Mateus Andrade|
 |23/06/2017|1.3|Atualizando funcionamento da Models dos Produtos|Miguel Pimentel|
 |23/06/2017|1.4|Atualizando parte do PagSeguro| Gustavo Lopes, Daniel Moura, Harrison Pedro|
+|23/06/2017|1.5|Inserindo funções do boleto|Harrison Pedro|
 
 
 ## Versão 1.0
@@ -30,7 +31,7 @@ No caso, seu token e email estão associados a sua conta
 
 ### Pagamento com cartão de crédito via PagSeguro
 
-São fornecidadas várias serviços, tais como criar requisições de pagamento, consultar transações por código, consultar transações por intervalos de datas, consultar transações abandonadas, receber notificações, enviar estorno de transações e cancelar transações.
+São fornecidas várias serviços, tais como criar requisições de pagamento, consultar transações por código, consultar transações por intervalos de datas, consultar transações abandonadas, receber notificações, enviar estorno de transações e cancelar transações.
 
 Para ter acesso a essas funcionalidades, você deve primeiramente executar o comando:
 
@@ -45,9 +46,24 @@ pagseguro.rb
 No caso, seu token e email estão associados a sua conta
 [PagSeguro](https://pagseguro.uol.com.br/preferencias/integracoes.jhtml#rmcl)
 
+### Pagamento via boleto bancário
+Para realizar um requisição de pagamento, é necessário instanciar uma das classes filhas[ItauBillet, BradescoBillet...] da classe BankBilet em sua controller de checkout, e também instanciar um objeto da classe Client provendo todas as informações requeridas ao inicializa-lo.
+As informações necessárias ao instanciar um objeto cliente são:
+cedente, documento_cedente, sacado, sacado_documento, valor, agencia, conta_corrente, convenio, numero_documento, data_vencimento, data_documento, instrucao1, instrucao2, instrucao3 e sacado_endereco.
+O usuário ao instalar a gem e instanciar um objeto e seguir os passos: 
+
+```ruby
+# user's checkout controller code
+cliente = E4Commerce::Client.new(cedente, documento_cedente, sacado...)
+pagamento = E4Commerce::ItauBillet.new
+pagamento.add_product(product)
+pagamento.calculate_total(pagamento.product_list)
+pagamento.create_payment(cliente)
+
+```
 #### Pagamentos
 
-Para realizar um requisão de pagamento, é necessário instanciar a classe PagSeguroPayment em sua controller de checkout.
+Para realizar um requisição de pagamento, é necessário instanciar a classe PagSeguroPayment em sua controller de checkout.
 
 O usuário ao instalar a gem precisa utilizar a classe PagSeguroPayment e instanciar um objeto e seguir os passos: 
 
